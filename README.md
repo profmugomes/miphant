@@ -2,7 +2,7 @@
 
 ![Status](https://img.shields.io/badge/status-arquivado--archived-red.svg)
 
-> **Aviso importante:** Este microframework foi **oficialmente arquivado** e não receberá mais atualizações, correções de bugs ou suporte para novas versões.
+> **Aviso importante:** Este projeto foi **oficialmente arquivado** e não receberá mais atualizações, correções de bugs ou suporte para novas versões.
 
 MiPhant is a desktop application runner that lets you build and run PHP applications as native desktop apps on **Linux** and **Windows**. It combines Electron with a built-in HTTPS server that executes PHP through the FastCGI protocol, using platform-native PHP runtimes.
 
